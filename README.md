@@ -72,3 +72,10 @@ The local server provides these JSON endpoints:
 - **Port 3000 is already in use:** Stop the other app using that port or set `PORT` to a different available port.
 - **The page cannot load trip data:** Confirm the server is running in the terminal and reload the page.
 - **A trip or expense is missing after moving the project:** Check that `data/trips.json` was copied with the project.
+
+* TEAM MEMBERS 
+@  MALLU SANDEEP KUMAR
+@	MANGAMPALLI RAJASHEKAR
+@	MANNEM THIRUPATHI SWAMY
+@	MANNERU RAVI TEJA
+@	MARELLA PUSHPA
