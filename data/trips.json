@@ -1,0 +1,12 @@
+[
+  {
+    "id": "3a4a6ca3-5549-47bf-8aff-8745aa8ce5cd",
+    "destination": "paris",
+    "startDate": "2026-11-29",
+    "endDate": "2026-12-17",
+    "budget": 200000,
+    "style": "Adventure",
+    "expenses": [],
+    "createdAt": "2026-11-28T14:42:36.704Z"
+  }
+]
